@@ -30,7 +30,8 @@ public class TC_001_RegisterUser extends BaseClass{
 		Assert.assertTrue(ap.isAccInfoTextVisible(), "Account info page is not visible");
 		
 		ap.selectTitle();
-		ap.enterPassword("Neha1234");
+		String pass= randomPassword();
+		ap.enterPassword(pass);
 		ap.selectDayMonthYear();
 		ap.clickCheckboxes();
 		

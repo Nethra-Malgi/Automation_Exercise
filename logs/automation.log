@@ -9,3 +9,7 @@
 2026-03-20 20:07:07 INFO  Utils:112 - [TestNG] Running:
   C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml
 
+2026-03-20 20:35:44 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml"
+2026-03-20 20:35:44 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml
+

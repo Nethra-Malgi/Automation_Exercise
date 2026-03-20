@@ -8,6 +8,7 @@ import java.util.Date;
 import java.util.HashMap;
 import java.util.Properties;
 
+import org.apache.commons.lang3.RandomStringUtils;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
@@ -54,6 +55,13 @@ public class BaseClass {
 		
 		driver.quit();
 	}
+	//generating random password
+	public String randomPassword()
+	{
+		String generatePass=RandomStringUtils.randomAlphanumeric(9);
+		return generatePass;
+	}
+	
 	
 	public String captureScreen(String tname)throws IOException
 	{
