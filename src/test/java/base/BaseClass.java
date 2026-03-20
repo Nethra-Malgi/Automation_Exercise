@@ -43,8 +43,7 @@ public class BaseClass {
 			default:System.out.println("invalid browser name");
 			}
 		}
-		driver=new ChromeDriver();
-	   driver.get(p.getProperty("url"));
+	    driver.get(p.getProperty("url"));
 		driver.manage().window().maximize();
 		
 	}
