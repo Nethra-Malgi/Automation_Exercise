@@ -8,13 +8,13 @@
     <parameter name="os" value="windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="testCases.TC_001_RegisterUser">
+      <class name="testCases.TC_002_LoginUser">
         <methods>
           <include name="tearDown"/>
+          <include name="loginFunctionality"/>
           <include name="setup"/>
-          <include name="registerUserTest"/>
         </methods>
-      </class> <!-- testCases.TC_001_RegisterUser -->
+      </class> <!-- testCases.TC_002_LoginUser -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

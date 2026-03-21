@@ -27,7 +27,7 @@ public class HomePage {
 		 
 	}
 	
-	public void clickSignup()
+	public void clickSignupOrLogin()
 	{
 		driver.findElement(signup).click();
 	}

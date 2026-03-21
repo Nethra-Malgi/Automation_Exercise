@@ -17,7 +17,7 @@ public class TC_001_RegisterUser_DataProvider extends BaseClass{
 	{
 		HomePage hp=new HomePage(driver);
 		Assert.assertTrue(hp.isHomePageVisible(), "home page is not visible");
-		hp.clickSignup();
+		hp.clickSignupOrLogin();
 	    //signup page
         SignUP sp=new SignUP(driver);
 		Assert.assertTrue(sp.isNewUserSignUpVisible(), "signup text is not visible");

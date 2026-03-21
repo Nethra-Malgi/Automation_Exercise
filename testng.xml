@@ -13,6 +13,7 @@
 		
       <classes>
 			<class name="testCases.TC_001_RegisterUser_DataProvider"></class>
+			<class name="testCases.TC_002_LoginUser"></class>
       </classes>
 	</test> <!-- Test -->
 </suite> <!-- Suite -->
