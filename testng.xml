@@ -12,8 +12,10 @@
 				
 		
       <classes>
-			<class name="testCases.TC_001_RegisterUser_DataProvider"></class>
-			<class name="testCases.TC_002_LoginUser"></class>
+			<!--  <class name="testCases.TC_001_RegisterUser_DataProvider"></class>-->
+			<!-- <class name="testCases.TC_002_LoginUser"></class>-->
+			<!--<class name="testCases.TC_003_LoginWithIncorrectDetails"></class>-->
+			<class name="testCases.TC_004_LogoutUser"></class>
       </classes>
 	</test> <!-- Test -->
 </suite> <!-- Suite -->

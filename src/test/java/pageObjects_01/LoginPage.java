@@ -17,6 +17,7 @@ public class LoginPage {
 	By email=By.name("email");
 	By password=By.name("password");
 	By loginButton=By.xpath("//button[@data-qa='login-button']");
+	By incorrectMail=By.xpath("//p[contains(text(),'incorrect!')]");
 	
 	public boolean isLoginToYourAccountTextVisible()
 	{
@@ -34,4 +35,9 @@ public class LoginPage {
 		driver.findElement(loginButton).click();
 	}
 	
+	public void verifyIncorrectText()
+	{
+		boolean status=driver.findElement(incorrectMail).isDisplayed();
+		System.out.println(status);
+	}
 }

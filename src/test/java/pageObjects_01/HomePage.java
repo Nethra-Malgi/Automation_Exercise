@@ -19,6 +19,7 @@ public class HomePage {
 	By deleteAcc=By.xpath("//a[text()=' Delete Account']");
 	By accDeleted=By.xpath("//b[normalize-space()='Account Deleted!']");
 	By cont1=By.xpath("//a[text()='Continue']");
+	By logout=By.xpath("//a[text()=' Logout']");
 	
 	
 	public boolean isHomePageVisible()
@@ -49,6 +50,11 @@ public class HomePage {
 	public void clickContinue1Button()
 	{
 		driver.findElement(cont1).click();
+	}
+	
+	public void clickLogout()
+	{
+		driver.findElement(logout).click();
 	}
 
 }

@@ -1,44 +1,12 @@
-2026-03-21 18:48:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:20 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:48:21 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:42 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml"
-2026-03-21 18:50:43 INFO  Utils:112 - [TestNG] Running:
+2026-03-21 19:12:41 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml"
+2026-03-21 19:12:41 INFO  Utils:112 - [TestNG] Running:
   C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml
 
-2026-03-21 18:50:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:44 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
-2026-03-21 18:50:45 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
-2026-03-21 18:50:46 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-03-21 19:13:51 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml"
+2026-03-21 19:13:51 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml
+
+2026-03-21 19:29:36 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml"
+2026-03-21 19:29:36 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\2230528\eclipse-workspace-seleniumJava\Automation_Exercise\testng.xml
+
